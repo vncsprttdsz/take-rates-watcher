@@ -2,9 +2,7 @@
   "sources": {
     "amazon_fba": {
       "changed_at": "2026-11-02T06:55:23+00:00",
-      "failing_since": "2026-11-28T17:49:47+00:00",
       "formato": 2,
-      "last_error": "nenhuma URL valida. Tentadas: https://venda.amazon.com.br/cresca/fba",
       "lines": [
         "Fulfillment da Amazon - FBA",
         "Experimente FBA Grátis por 30 dias*",
