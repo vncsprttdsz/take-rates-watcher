@@ -1342,16 +1342,7 @@
         }
       ],
       "text_hash": "636e0da874d4df2e64b7909e2e04436c7d9b01b9503a35352f470f8978f9681c",
-      "url": "https://www.mercadolivre.com.br/ajuda/40538",
-      "variants": [
-        {
-          "key": [
-            "0b0ac149cea55732cf3647b5043884ee99fa268ef4bf41093c6bab483d1058ff",
-            "https://www.mercadolivre.com.br/ajuda/40538"
-          ],
-          "last_seen": "2026-11-13"
-        }
-      ]
+      "url": "https://www.mercadolivre.com.br/ajuda/40538"
     },
     "shopee_comissao": {
       "changed_at": "2026-11-06T16:56:30+00:00",
