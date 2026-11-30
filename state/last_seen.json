@@ -467,7 +467,7 @@
       ]
     },
     "mercadolivre_custos": {
-      "changed_at": "2026-11-13T20:56:12+00:00",
+      "changed_at": "2026-11-30T21:18:55+00:00",
       "formato": 2,
       "lines": [
         "Custos dos Envios no Mercado Livre para MercadoLíder, reputação verde ou sem reputação",
@@ -544,7 +544,7 @@
         "De 125 a 150 kg R$ 127,45",
         "Mais de 150 kg R$ 167,05",
         "*Os produtos de menos de R$ 19 pagam no máximo metade do preço do produto no custo de envio.",
-        "**Nas lojas de supermercado, oferecemos frete grátis em milhares de carrinhos a partir de um valor mínimo, que pode variar de acordo com a localização do comprador e as rotas disponíveis para entrega. De qualquer forma, o comprador será informado sobre o valor mínimo para frete grátis antes da compra. Confira as condições e limitações da oferta de frete grátis",
+        "**Nas lojas de supermercado, oferecemos frete grátis em milhares de carrinhos a partir de um valor mínimo, que pode variar de acordo com a localização do comprador e as rotas disponíveis para entrega. De qualquer forma, o comprador será informado sobre o valor mínimo para frete grátis antes da compra.",
         "Em alguns casos excepcionais, você oferece envio com desconto ao invés de frete grátis. Isso vai depender do preço, peso do produto e localização do comprador.",
         "Lembre-se de que, se você vender kits, pagará apenas um único custo por kit vendido.",
         "Importante! Algumas categorias têm custos de envio diferenciados, por exceção, em razão da natureza dos produtos:",
@@ -777,13 +777,6 @@
         "brl:99.05": "De 50 a 60 kg R$ 8,05 R$ 11,85 R$ 13,05 R$ 75,55 R$ 87,25 R$ 99,05 R$ 110,25 R$ 119,05",
         "brl:99.99": "Peso R$ 0 a R$ 18,99* R$ 19 a R$ 48,99 R$ 49 a R$ 78,99 R$ 79 a R$ 99,99 R$ 100 a R$ 119,99 R$ 120 a R$ 149,99 R$ 150 a R$ 199,99 A partir de R$ 200",
         "pct:50.00": "Até 50% de desconto nos seus custos por ter reputação verde. Os valores da tabela já incluem esse desconto."
-      },
-      "pending": {
-        "key": [
-          "1e9daeb40ecdd5ac38cadcdadf973d2008239df07d5fe5bfaf5e2c675e6a003e",
-          "https://www.mercadolivre.com.br/ajuda/40538"
-        ],
-        "seen_at": "2026-11-30T16:49:26+00:00"
       },
       "sections": [
         "Custos dos Envios no Mercado Livre para MercadoLíder, reputação verde ou sem reputação",
@@ -1348,8 +1341,17 @@
           "titulo": "Custos por oferecer frete grátis rápido para produtos abaixo de R$ 79 (opcional)"
         }
       ],
-      "text_hash": "636e0da874d4df2e64b7909e2e04436c7d9b01b9503a35352f470f8978f9681c",
-      "url": "https://www.mercadolivre.com.br/ajuda/40538"
+      "text_hash": "1e9daeb40ecdd5ac38cadcdadf973d2008239df07d5fe5bfaf5e2c675e6a003e",
+      "url": "https://www.mercadolivre.com.br/ajuda/40538",
+      "variants": [
+        {
+          "key": [
+            "636e0da874d4df2e64b7909e2e04436c7d9b01b9503a35352f470f8978f9681c",
+            "https://www.mercadolivre.com.br/ajuda/40538"
+          ],
+          "last_seen": "2026-11-30"
+        }
+      ]
     },
     "shopee_comissao": {
       "changed_at": "2026-11-06T16:56:30+00:00",
