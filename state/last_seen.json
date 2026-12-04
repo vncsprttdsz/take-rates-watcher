@@ -169,7 +169,7 @@
         "Funcionamento",
         "Funcionamento",
         "Funcionamento",
-        "Programa de filiais",
+        "Funcionamento",
         "Expanda seu negócio com o FBA - Fulfillment da Amazon"
       ],
       "tables": [],
@@ -448,16 +448,7 @@
       ],
       "tables": [],
       "text_hash": "5ea58def0d5f2fa120a4ee39c1d991febb20b9777f5333f3b2a23363c8de68de",
-      "url": "https://venda.amazon.com.br/precos",
-      "variants": [
-        {
-          "key": [
-            "832b4398380e39d5483ff90f570b2fbf48da22ea359ca9fd62507b996f6288de",
-            "https://venda.amazon.com.br/precos"
-          ],
-          "last_seen": "2026-11-19"
-        }
-      ]
+      "url": "https://venda.amazon.com.br/precos"
     },
     "mercadolivre_custos": {
       "changed_at": "2026-11-30T21:18:55+00:00",
