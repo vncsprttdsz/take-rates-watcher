@@ -169,7 +169,7 @@
         "Funcionamento",
         "Funcionamento",
         "Funcionamento",
-        "Funcionamento",
+        "Programa de filiais",
         "Expanda seu negócio com o FBA - Fulfillment da Amazon"
       ],
       "tables": [],
@@ -1326,16 +1326,7 @@
         }
       ],
       "text_hash": "1e9daeb40ecdd5ac38cadcdadf973d2008239df07d5fe5bfaf5e2c675e6a003e",
-      "url": "https://www.mercadolivre.com.br/ajuda/40538",
-      "variants": [
-        {
-          "key": [
-            "636e0da874d4df2e64b7909e2e04436c7d9b01b9503a35352f470f8978f9681c",
-            "https://www.mercadolivre.com.br/ajuda/40538"
-          ],
-          "last_seen": "2026-11-30"
-        }
-      ]
+      "url": "https://www.mercadolivre.com.br/ajuda/40538"
     },
     "shopee_comissao": {
       "changed_at": "2026-11-06T16:56:30+00:00",
