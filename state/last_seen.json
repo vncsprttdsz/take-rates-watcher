@@ -91,6 +91,13 @@
         "pct:3.50": "Para contas novas em FBA são 30 dias com isenção de tarifas de gestão logística, coleta e armazenamento. Para contas existentes em FBA, tarifa única de logística de R$ 6 para produtos com preço de venda igual ou superior a R$ 79, além de isenção total das tarifas de coleta e armazenagem. Para manter o benefício, é necessário investir no mínimo 3,5% da receita total de produtos elegíveis em anúncios patrocinados na Amazon Ads.",
         "pct:5.00": "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime"
       },
+      "pending": {
+        "key": [
+          "12590136280d9b766ba2e1ef52ee3f30a773a981c66d4a2c07654cad907e7461",
+          "https://venda.amazon.com.br/cresca/fba"
+        ],
+        "seen_at": "2026-12-18T19:04:12+00:00"
+      },
       "sections": [
         "",
         "Experimente FBA Grátis por 30 dias*",
