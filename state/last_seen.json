@@ -1,12 +1,12 @@
 {
   "sources": {
     "amazon_fba": {
-      "changed_at": "2026-11-02T06:55:23+00:00",
+      "changed_at": "2026-12-19T01:45:08+00:00",
       "formato": 2,
       "lines": [
         "Fulfillment da Amazon - FBA",
         "Experimente FBA Grátis por 30 dias*",
-        "*Já é FBA? Pague apenas R$ 6 em tarifa de logística para produtos a partir de R$ 79.",
+        "*Já é FBA? Experimente tarifas diferenciadas para produtos a partir de R$ 79.",
         "O que é FBA?",
         "Custos",
         "Comece com FBA",
@@ -16,7 +16,7 @@
         "\"Participando do FBA a gente conseguiu suprir a necessidade de atender o Brasil inteiro, com um preço legal.\"",
         "Obs: Existem determinados produtos que não podem ser enviados via FBA para algumas regiões por razões operacionais, econômicas ou regulatórias, ou devido à natureza específica do produto.",
         "Quem vende na Amazon usando FBA cresce as vendas em uma média de 4x*",
-        "Beneficios de usar o programa de logística da Amazon no seu negócio",
+        "Benefícios de usar o programa de logística da Amazon no seu negócio",
         "Suas vendas podem aumentar ao garantir aos clientes uma entrega grátis, rápida e segura.",
         "A logística de envio de pedidos fica por conta da Amazon e você fica livre para se concentrar na expansão do seu negócio.",
         "O FBA - Fulfillment da Amazon está disponível para vendedores parceiros com conta registrada na Amazon.com.br com CNPJ que atenda aos seguintes critérios de elegibilidade:",
@@ -34,8 +34,10 @@
         "O Programa de Filiais da Amazon ajuda sua empresa a tornar-se elegível ao FBA – Logística da Amazon, por meio da criação de uma filial em qualquer estado onde a Amazon possui um Centro de Distribuição ativo.",
         "Expanda sua operação abrindo sua filial FBA em Minas Gerais ou Rio de Janeiro!",
         "ATIVOS E NOVOS NO FBA",
-        "Experimente FBA GRÁTIS durante 30 dias ou TARIFA DE R$ 6 para produtos a partir de R$ 79",
-        "Para contas novas em FBA são 30 dias com isenção de tarifas de gestão logística, coleta e armazenamento. Para contas existentes em FBA, tarifa única de logística de R$ 6 para produtos com preço de venda igual ou superior a R$ 79, além de isenção total das tarifas de coleta e armazenagem. Para manter o benefício, é necessário investir no mínimo 3,5% da receita total de produtos elegíveis em anúncios patrocinados na Amazon Ads.",
+        "Experimente FBA GRÁTIS durante 30 dias",
+        "Para contas novas em FBA são 30 dias com isenção de tarifas de gestão logística, coleta e armazenamento.",
+        "Já está ativo em FBA?",
+        "Experimente tarifas diferenciadas para produtos a partir de R$ 79.",
         "ATIVOS E NOVOS NO FBA",
         "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime",
         "Adicione novos produtos à loja da Amazon que sejam elegíveis a Entrega Prime (FBA e FBA Onsite) e tenha a taxa de comissão de venda reduzida para 5% nas primeiras 100 unidades de tamanho padrão ou 50 unidades de tamanho extra grande, por até 120 dias. Inscreva-se agora",
@@ -86,17 +88,8 @@
       ],
       "numbers": {
         "brl:19.00": "Frete grátis: abaixo R$ 19",
-        "brl:6.00": "*Já é FBA? Pague apenas R$ 6 em tarifa de logística para produtos a partir de R$ 79.",
-        "brl:79.00": "*Já é FBA? Pague apenas R$ 6 em tarifa de logística para produtos a partir de R$ 79.",
-        "pct:3.50": "Para contas novas em FBA são 30 dias com isenção de tarifas de gestão logística, coleta e armazenamento. Para contas existentes em FBA, tarifa única de logística de R$ 6 para produtos com preço de venda igual ou superior a R$ 79, além de isenção total das tarifas de coleta e armazenagem. Para manter o benefício, é necessário investir no mínimo 3,5% da receita total de produtos elegíveis em anúncios patrocinados na Amazon Ads.",
+        "brl:79.00": "*Já é FBA? Experimente tarifas diferenciadas para produtos a partir de R$ 79.",
         "pct:5.00": "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime"
-      },
-      "pending": {
-        "key": [
-          "12590136280d9b766ba2e1ef52ee3f30a773a981c66d4a2c07654cad907e7461",
-          "https://venda.amazon.com.br/cresca/fba"
-        ],
-        "seen_at": "2026-12-18T23:44:43+00:00"
       },
       "sections": [
         "",
@@ -111,7 +104,7 @@
         "Depoimentos de vendedores da Amazon Brasil que usam FBA",
         "Depoimentos de vendedores da Amazon Brasil que usam FBA",
         "Quem vende na Amazon usando FBA cresce as vendas em uma média de 4x*",
-        "Beneficios de usar o programa de logística da Amazon no seu negócio",
+        "Benefícios de usar o programa de logística da Amazon no seu negócio",
         "Suas ofertas ganham entrega Prime e chegam mais rápido",
         "Ganhe tempo e melhore a produtividade da sua equipe",
         "Quem pode usar o Fulfillment da Amazon?",
@@ -129,9 +122,11 @@
         "Programa de Filiais da Amazon",
         "Venha para Minas Gerais e Rio de Janeiro!",
         "Programas de incentivo para o vendedor Amazon",
-        "Experimente FBA GRÁTIS durante 30 dias ou TARIFA DE R$ 6 para produtos a partir de R$ 79",
-        "Experimente FBA GRÁTIS durante 30 dias ou TARIFA DE R$ 6 para produtos a partir de R$ 79",
-        "Experimente FBA GRÁTIS durante 30 dias ou TARIFA DE R$ 6 para produtos a partir de R$ 79",
+        "Experimente FBA GRÁTIS durante 30 dias",
+        "Experimente FBA GRÁTIS durante 30 dias",
+        "Experimente FBA GRÁTIS durante 30 dias",
+        "Experimente FBA GRÁTIS durante 30 dias",
+        "Experimente FBA GRÁTIS durante 30 dias",
         "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime",
         "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime",
         "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime",
@@ -176,12 +171,21 @@
         "Funcionamento",
         "Funcionamento",
         "Funcionamento",
-        "Programa de filiais",
+        "Funcionamento",
         "Expanda seu negócio com o FBA - Fulfillment da Amazon"
       ],
       "tables": [],
-      "text_hash": "a06cc55b2be79a76ad90189e8c5957c5dff9fb41bcc022e58c31e0a8a8889772",
-      "url": "https://venda.amazon.com.br/cresca/fba"
+      "text_hash": "12590136280d9b766ba2e1ef52ee3f30a773a981c66d4a2c07654cad907e7461",
+      "url": "https://venda.amazon.com.br/cresca/fba",
+      "variants": [
+        {
+          "key": [
+            "a06cc55b2be79a76ad90189e8c5957c5dff9fb41bcc022e58c31e0a8a8889772",
+            "https://venda.amazon.com.br/cresca/fba"
+          ],
+          "last_seen": "2026-12-19"
+        }
+      ]
     },
     "amazon_precos": {
       "changed_at": "2026-11-19T17:19:36+00:00",
