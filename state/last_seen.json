@@ -91,13 +91,6 @@
         "brl:79.00": "*Já é FBA? Experimente tarifas diferenciadas para produtos a partir de R$ 79.",
         "pct:5.00": "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime"
       },
-      "pending": {
-        "key": [
-          "12d75bae8c262b89b75ae013ef7fab7c38b2fbd57ff64d025541e7bf6f131c65",
-          "https://venda.amazon.com.br/cresca/fba"
-        ],
-        "seen_at": "2026-12-19T15:36:27+00:00"
-      },
       "sections": [
         "",
         "Experimente FBA Grátis por 30 dias*",
