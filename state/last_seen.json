@@ -1,12 +1,12 @@
 {
   "sources": {
     "amazon_fba": {
-      "changed_at": "2026-12-19T01:45:08+00:00",
+      "changed_at": "2026-12-20T01:29:19+00:00",
       "formato": 2,
       "lines": [
         "Fulfillment da Amazon - FBA",
         "Experimente FBA Grátis por 30 dias*",
-        "*Já é FBA? Experimente tarifas diferenciadas para produtos a partir de R$ 79.",
+        "*Já é FBA? Experimente tarifas diferenciadas para produtos a partir de R$ 79",
         "O que é FBA?",
         "Custos",
         "Comece com FBA",
@@ -88,15 +88,8 @@
       ],
       "numbers": {
         "brl:19.00": "Frete grátis: abaixo R$ 19",
-        "brl:79.00": "*Já é FBA? Experimente tarifas diferenciadas para produtos a partir de R$ 79.",
+        "brl:79.00": "*Já é FBA? Experimente tarifas diferenciadas para produtos a partir de R$ 79",
         "pct:5.00": "Taxa de comissão reduzida para 5% para produtos novos com Entrega Prime"
-      },
-      "pending": {
-        "key": [
-          "12d75bae8c262b89b75ae013ef7fab7c38b2fbd57ff64d025541e7bf6f131c65",
-          "https://venda.amazon.com.br/cresca/fba"
-        ],
-        "seen_at": "2026-12-19T23:08:25+00:00"
       },
       "sections": [
         "",
@@ -178,11 +171,11 @@
         "Funcionamento",
         "Funcionamento",
         "Funcionamento",
-        "Funcionamento",
+        "Programa de filiais",
         "Expanda seu negócio com o FBA - Fulfillment da Amazon"
       ],
       "tables": [],
-      "text_hash": "12590136280d9b766ba2e1ef52ee3f30a773a981c66d4a2c07654cad907e7461",
+      "text_hash": "12d75bae8c262b89b75ae013ef7fab7c38b2fbd57ff64d025541e7bf6f131c65",
       "url": "https://venda.amazon.com.br/cresca/fba",
       "variants": [
         {
@@ -191,6 +184,13 @@
             "https://venda.amazon.com.br/cresca/fba"
           ],
           "last_seen": "2026-12-19"
+        },
+        {
+          "key": [
+            "12590136280d9b766ba2e1ef52ee3f30a773a981c66d4a2c07654cad907e7461",
+            "https://venda.amazon.com.br/cresca/fba"
+          ],
+          "last_seen": "2026-12-20"
         }
       ]
     },
